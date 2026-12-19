@@ -2,24 +2,27 @@
 
 Software developer from India, BE in Computer Science from Bennett University (2025). I build web applications with React, Node.js, Express and PostgreSQL, and I'm currently looking for a software developer role.
 
-## 🔨 Currently building
+## 🎬 Featured project — CineBook (live)
 
-**[Ticket Booking System](https://github.com/UtkarshShukla-dev01/ticket-booking-system)** — a movie ticket booking app, built step by step in public.
+**[CineBook — Movie Ticket Booking System](https://github.com/UtkarshShukla-dev01/ticket-booking-system)** · **[▶ Live demo](https://cinebook-eight-iota.vercel.app)**
 
-- Express + PostgreSQL backend with a layered structure (routes → repository → database)
-- Database design that prevents double-booking at the PostgreSQL level, not just in app code
-- JWT authentication with bcrypt password hashing
-- Automated tests for the API and auth flow
+A full-stack movie ticket booking app, built step by step and deployed live: React frontend on Vercel, Express API + PostgreSQL on Render.
 
-Status: backend and authentication done, booking flow in progress, frontend and deployment next. The repo README tracks exactly what is finished and what is not.
+- Movies/shows browsing, visual 80-seat map, signup/login, My Bookings
+- 10-minute seat hold with lazy expiry; confirm/cancel frees seats automatically
+- Double-booking prevented inside PostgreSQL with a partial unique index + transactional booking — two people can't book the same seat, even at the same second
+- Server-side pricing (premium seats 1.5× base, money in integer paise), JWT auth with bcrypt password hashing
+- 67 automated tests (55 server, 12 client); production DB auto-runs schema + seed on deploy
+
+Try it with the demo login `demo@example.com` / `Demo@1234`. Note: the backend is on Render's free tier, so the first load after idle can take ~50 seconds to wake up. Payment integration is the next step — confirming currently simulates payment.
 
 ## 🧰 Stack
 
 - **Languages:** JavaScript, C++, SQL, HTML, CSS
-- **Frontend:** React
+- **Frontend:** React (Vite, React Router)
 - **Backend:** Node.js, Express, REST APIs
 - **Database:** PostgreSQL
-- **Tools:** Git, GitHub, Docker (learning), Vercel
+- **Tools:** Git, GitHub, Docker Compose, Vercel, Render
 
 ## 📚 Currently learning
 
@@ -30,6 +33,5 @@ Status: backend and authentication done, booking flow in progress, frontend and 
 ## 📫 Connect
 
 - LinkedIn: [utkarsh-shukla](https://www.linkedin.com/in/utkarsh-shukla-b33bb323b/)
-- Portfolio: [utkarshshukla portfolio](https://portfolio-git-main-utkarshshukla-dev01s-projects.vercel.app/)
 
 Open to software developer roles — remote or relocation.
